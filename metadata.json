@@ -1,0 +1,6 @@
+{
+  "name": "AI Men's Accessories Growth Assistant",
+  "description": "AI-powered marketing, content calendar, audience discovery, customer DM chatbot, lead management, and analytics dashboard for small men's chains and accessories businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
